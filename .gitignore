@@ -11,6 +11,19 @@ __pycache__/
 AppData/
 NTUSER.DAT
 *.log
+# IDE faylları
+.vscode/
+.idea/
+*.iml
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Sistem faylları
+AppData/
+NTUSER.DAT
+*.log
 
 # Ev qovluğunda Projects qovluğu yarat
 mkdir -p ~/Projects/MyProject
