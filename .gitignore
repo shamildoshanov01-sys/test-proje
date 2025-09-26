@@ -1,0 +1,20 @@
+# IDE faylları
+.vscode/
+.idea/
+*.iml
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Sistem faylları
+AppData/
+NTUSER.DAT
+*.log
+
+# Ev qovluğunda Projects qovluğu yarat
+mkdir -p ~/Projects/MyProject
+
+# Layihə qovluğuna keç
+cd ~/Projects/MyProject
+
